@@ -1,0 +1,6 @@
+1. find average of array elements
+2.multiply each element of array by 10
+4.find maximum element in an array
+5.Return sum of positive and negative numbers
+6.Count the numbers of zero and ones
+7.find unsorted elements in an  array
