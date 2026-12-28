@@ -10,3 +10,6 @@ public class arrayproblem4 {
         System.out.println("Maximum element in the array is: "+max);
     }
     }
+    //Complexity:
+//Time: O(n) – compares each element once.
+//Space: O(1) – uses only one extra variable.
