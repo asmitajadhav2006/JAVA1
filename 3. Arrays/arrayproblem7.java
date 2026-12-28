@@ -16,3 +16,6 @@ public class arrayproblem7 {
     }
     
 }
+//Complexity:
+// - Time: O(n) – checks every element once.
+// - Space: O(1) – uses two counter variables.
