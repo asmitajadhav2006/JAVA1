@@ -9,3 +9,5 @@ public class arrayproblem8 {
         }
     }
 }
+//Time: O(n) – compares neighboring elements.
+// Space: O(1) – no extra array is created.

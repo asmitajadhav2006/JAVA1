@@ -4,3 +4,4 @@
 5.Return sum of positive and negative numbers
 6.Count the numbers of zero and ones
 7.find unsorted elements in an  array
+8.write the maximum element in array by using Math.max
