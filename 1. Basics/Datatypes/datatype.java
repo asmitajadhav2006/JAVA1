@@ -2,8 +2,25 @@ package Datatypes;
 
 public class datatype {
     public static void main(String [] args){
-       //primitive data types
-      // numeric data types
+        //TYPECASTING OF DATA
+          //1. IMPLICIT :AUTOMATIC CONVERSION OF SMALL DATATYPE IN THE BIG DATATYPE WITHOUT ERROR OCCURANCE
+          //if  it is not in the range specificed then data loss occur over there.
+       
+           byte num8=124;
+           byte newnum=num8;
+           System.out.println(num8);
+          
+          
+           //2. EXPLICIT : NEED TO DO MANULA CONVERSION BY CONVERTING BIG DATATYPE INTO SMALL DATATYPE 
+           
+           long num55=123456789;
+           long newnum6=(int)(num55);
+           System.out.println("newnum6");
+
+
+  
+      //primitive data types
+      // numeric data types short,int,byte,long
        //1. byte    
        byte num1=127;
          System.out.println(num1);
@@ -30,10 +47,18 @@ public class datatype {
          //7. char
          char ch='A';
          System.out.println(ch);
+         
+         char ch1='a';
+         System.out.println("ch1: " + (ch1+2));
 
-         //8. boolean
+char ch2='1';
+System.out.println((char)(ch2+2));
+
+        
+         //8. boolean char,float
          boolean isJavaFun=true;
          System.out.println(isJavaFun);
+
     
 }
 }
