@@ -1,6 +1,6 @@
 package operators;
 
-public class operations {
+public class Arithmatic {
     public static void main(String[] args) {
         int CurrentStreak=45;
         int CurrentGoal=78;

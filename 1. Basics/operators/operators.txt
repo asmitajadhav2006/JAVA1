@@ -1,0 +1,46 @@
+operators are the Symbol to perform calculation on the given operands.
+operand is the digit 
+there are eight types of operator
+1.Arithmatic operator.
+-addition  a+b
+-subtraction a-b
+-multiplication a*b
+-division a/b
+-modulus  a%b
+
+2.Relational operator.
+-greater than a>b
+-less than    a<b
+- equal to    a=b
+-not equal to  a!=b
+-less than equal to a<=b
+-greater than equal to  a>=b
+
+3.logical operator.
+-and a&&b
+-or  a||b
+-not a!b
+
+4.bitwise operator.
+-And a&b
+-or  a|b
+-xor a^b
+-not a!b
+-left shift a<<b
+-right shift a>>b
+
+5.Ternary operator.
+variable=(condition)?value if true :vslue if false
+6.Assignment operator.
+-add equal
+-subtract equal 
+-multiply equal
+-divide equal
+-modulus equal
+
+7.unary operator
+-unary plus
+-unary minus
+-increment
+-decrement
+-logical not
