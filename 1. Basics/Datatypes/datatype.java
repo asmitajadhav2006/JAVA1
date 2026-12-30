@@ -62,3 +62,9 @@ System.out.println((char)(ch2+2));
     
 }
 }
+/*It is just a type of data that defines the value stored in memory (Variable) called as Datatype*/
+
+
+/*SYNTAX:
+DATATYPE VARIABLE=VALUE;*/
+
