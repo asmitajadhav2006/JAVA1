@@ -1,4 +1,4 @@
-public class student {
+public class student1 {
 
     // Attributes
     String name;
@@ -22,7 +22,7 @@ public class student {
     public static void main(String args[]) {
 
         // Creating an object
-        student s1 = new student();
+        student1 s1 = new student1();
 
         // Assigning values
         s1.name = "Asmita";
@@ -41,3 +41,8 @@ public class student {
         s1.attendance();
     }
 }
+/*An object is an instance of a class.
+
+In simple words:
+- Class = Blueprint or design.
+- Object = Real thing created using that blueprint.*/
