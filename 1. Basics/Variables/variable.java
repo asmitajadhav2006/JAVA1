@@ -51,3 +51,11 @@ public class variable {
         int DAYS_IN_YEAR=365;
     }
 }
+/*A variable is a named memory location used to store data.
+
+Every variable in Java must have:
+
+A data type
+A unique name
+A value (optional at declaration)
+ */
