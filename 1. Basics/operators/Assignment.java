@@ -11,6 +11,9 @@ public class Assignment {
         System.out.println(life/=days);
         System.out.println(life==days);
         System.out.println(life%=days);
+        System.out.println(life=days);
+        
+
     }
     
 }

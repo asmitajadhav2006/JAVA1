@@ -8,6 +8,8 @@ public class Logical {
         System.out.println(jasmine&&marrigold);
         System.out.println(jasmine||marrigold);
         System.out.println(jasmine!=marrigold);
+        System.out.println(!jasmine); 
+
     } 
     
 }
